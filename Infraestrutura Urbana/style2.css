@@ -1,0 +1,210 @@
+body {
+      background-color: rgb(255, 248, 209);
+      animation: aparecer 1.5s ease forwards;
+    }
+    /* ===== MENU FIXO NO TOPO ===== */
+.menu {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #4d99d8;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15); /* sombra elegante */
+}
+
+/* container interno do menu */
+.menu-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 15px 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* logo */
+.logo {
+    color: rgb(255, 255, 255);
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* lista do menu */
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+    margin: 0;
+    padding: 0;
+}
+
+/* links */
+.menu a {
+    position: relative;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 500;
+    padding-bottom: 5px;
+}
+
+/* linha animada embaixo */
+.menu a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background-color: rgb(252, 252, 252);
+    transition: width 0.3s ease;
+}
+
+/* hover */
+.menu a:hover::after {
+    width: 100%;
+}
+/* rolamento suave para âncoras */
+html { scroll-behavior: smooth; }
+
+/* evitar que o menu cubra os títulos quando rolando */
+h2 {
+    scroll-margin-top: 150px;
+}
+
+/* Forçar alinhamento à esquerda para títulos e parágrafos */
+h1, h2 {
+  text-align: left;
+  margin-left: 0;
+}
+
+p {
+    color:rgb(26,46,15);
+    text-align: left;
+    font-size:14px;
+    margin-left: 0;
+}
+
+/* ===== MENU TOPO ===== */
+.menu-topo {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: #13240cee;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.menu-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu-topo ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-topo a {
+  color: white;
+  text-decoration: none;
+}
+.card .card-text {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+/* ===== CARDS ===== */
+
+.cards-container{
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+  padding: 35px 45px;
+}
+
+.card{
+  background: rgba(49, 97, 39, 0.2);;
+  width: 250px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px solid rgba(89, 163, 80, 0.3);
+  text-align: center;
+  transition: 0.3s; /* animação suave */
+}
+
+/* EFEITO HOVER */
+.card:hover{
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.card img{
+  width: 100%;
+  border-radius: 8px;
+}
+
+.card:hover {
+    transform: translateY(-10px);      /* sobe ao passar o mouse */
+    box-shadow: 0 15px 25px rgba(0,0,0,0.2); /* sombra mais forte */}
+
+
+.card-p {
+    background: rgba(49, 97, 39, 0.2);
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    border: 1px solid rgba(89, 163, 80, 0.3);
+    padding: 20px;
+    margin: 24px auto;               /* centraliza e dá espaço em cima/embaixo */
+    max-width: 900px;                /* evita ficar muito largo */
+    width: fit-content;              /* acompanha o conteúdo */
+    display: block;                  /* permite margin auto para centralizar */
+    text-align: center;              /* centraliza o texto */
+}
+
+.card-p p{
+    max-width: 900px; /* impede o texto de ficar gigante */
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+h1 {
+  color: #769c56;
+  font-size: 24px;
+  text-align: center;
+
+}
+
+.titulo-parceiros {
+    color:rgb(47, 68, 36); 
+    background-color: rgb(154, 196, 135);font-size:36px; 
+    backdrop-filter: blur(10px);
+    text-align: center;
+    margin-top: 100px; /* espaço abaixo do menu */
+}
+.btn-preco{
+background-color: rgb(119,148,105);
+color: white;
+border: none;
+padding: 10px 20px;
+border-radius: 6px;
+cursor: pointer;
+font-size: 16px;
+margin-top: 10px;
+}
+
+.btn-preco:hover{
+background-color: rgb(90,120,80);
+}

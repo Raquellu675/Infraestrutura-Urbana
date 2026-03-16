@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>test if</title>
+    <style>
+    
+   
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5); /* escurece a imagem para destacar o texto */
+}
+
+.hero-content {
+  position: relative;
+  text-align: center;
+  color: #fff;
+}
+
+.hero-content h2 {
+  font-size: 56px;
+  font-weight: 700;
+}
+
+.hero-content p {
+  font-size: 18px;
+  max-width: 600px;
+  margin: 0 auto 30px;
+}
+
+.btn-hero {
+  padding: 12px 32px;
+  background: #fff;
+  color: #111;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 30px; /* deixa arredondado */
+  transition: 0.3s;
+}
+
+.btn-hero:hover {
+  background: #13240c;
+  color: #eedec0;
+}
+/* ================= CARDS ================= */
+.cards {
+    display: flex;
+    gap: 20px;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+.card {
+    min-width: 280px;
+    background: #f7fae3;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: 0.3s;
+    padding: 20px 10px;
+    margin-bottom: 20px;
+
+}
+
+.card img {
+    width: 100%;
+    height: 340px;
+    object-position: center;
+}
+
+.card-info {
+    padding: 15px;
+    text-decoration: none;
+
+}
+
+.card h3 {
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+    </style>
+</head>
+<body>
+     <!-- HERO / BANNER PRINCIPAL -->
+<section class="hero">
+  <div class="hero-overlay"></div> <!-- overlay escuro -->
+  <div class="hero-content">
+    <h2>UrbanGreen Smart</h2>
+    <p></p>
+    <a href="colecoes.html" class="btn-hero">Ver coleção</a>
+  </div>
+</section>
+
+<!--Lançamentos-->
+<section class="section" id="lancamentos">
+    <div class="section-header">
+        <h2>Lançamentos</h2>
+        <div class="arrows">
+            <button class="arrow-left"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="arrow-right"><i class="fa-solid fa-chevron-right"></i></button>
+            
+        </div>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://br.web.img2.acsta.net/img/04/71/04712910ab37ea0722ef92320cf4e1ca.jpg">
+            <div class="card-info">
+                <h3>O agente secreto</h3>
+                <a href="https://www.ingresso.com/filme/o-agente-secreto"target="_blank" class="btn-card">Confira detalhes</a>
+                </button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://ingresso-a.akamaihd.net/prd/img/movie/o-ultimo-azul/f7823c87-dfbd-4629-a932-5f34ddd4cfbe.webp">
+            <div class="card-info">
+                <h3>O último azul</h3>
+                <a href="https://www.netflix.com/br/title/82064521"target="_blank" class="btn-card">Assista agora</a>
+                </button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://ingresso-a.akamaihd.net/prd/img/movie/homem-com-h/8a5460e8-b0b0-4e1c-9801-70ad655fce2a.webp">
+            <div class="card-info">
+                <h3>Homem com H</h3>
+                <a href="https://www.netflix.com/br/title/81754156"target="_blank" class="btn-card">Assista agora</a>
+
+                </button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/pt/thumb/5/57/Ainda_Estou_Aqui_2024_poster.jpg/250px-Ainda_Estou_Aqui_2024_poster.jpg">
+            <div class="card-info">
+                <h3>Ainda estou aqui</h3>
+                <a href="https://globoplay.globo.com/ainda-estou-aqui/t/rJrXxvJ2s8/"target="_blank" class="btn-card">Assista agora</a>
+                </button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://ingresso-a.akamaihd.net/prd/img/movie/chico-bento-e-a-goiabeira-maraviosa/eedb1aa3-6ab3-49d1-975c-942b319c7826.webp">
+            <div class="card-info">
+                <h3>Chico Bento-O filme</h3>
+                <a href="https://www.primevideo.com/-/pt/detail/Chico-Bento-e-a-Goiabeira-Maraviosa/0OJ53BBJ97VMXRBEDFKSUGO37T"target="_blank" class="btn-card">Assista agora</a>
+                </button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://ingresso-a.akamaihd.net/prd/img/movie/kasa-branca/45dcd736-88ec-436e-a397-21fc3801e0c4.webp">
+            <div class="card-info">
+                <h3>Kasa branca</h3>
+                <a href="https://globoplay.globo.com/kasa-branca/t/K8VxzqcvqK/"target="_blank" class="btn-card">Assista agora</a>                    
+                </button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://br.web.img3.acsta.net/c_310_420/img/63/01/63011f2d73db0d394332a191be9e4621.jpg">
+            <div class="card-info">
+                <h3>A melhor mãe do mundo</h3>
+                <a href="https://www.netflix.com/br/title/82043086"target="_blank" class="btn-card">Assista agora</a>                    
+                </button>
+            </div>
+        </div>
+
+    </section>
+
+</body>
+</html>

@@ -1,0 +1,326 @@
+
+   body {
+            background-color: rgb(255, 248, 209);
+    }
+/* ================= HERO / BANNER ================= */
+
+.hero{
+    position: relative;
+    height: 80vh;
+
+    background-image: url("img2/imagem\ 1\ ib.jpg");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+/* camada escura por cima da imagem */
+.hero-overlay{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0, 0, 0, 0.5); /* escurece o fundo */
+}
+
+/* conteúdo do banner */
+.hero-content{
+  position: relative; /* fica acima do overlay */
+  z-index: 2;
+}
+
+/* título principal */
+.hero-content h2{
+  font-size: 48px;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+/* subtítulo */
+.hero-content p{
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.btn-hero {
+  padding: 12px 32px;
+  background:#13240c1a;
+  color:rgb(255, 248, 209);
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 30px; /* deixa arredondado */
+  transition: 0.3s;
+}
+
+.btn-hero:hover {
+  background: #334e2c;
+  color: #fff;
+}
+/* ===== MENU TOPO ===== */
+.menu-topo {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color:#13240cee;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.menu-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu-topo ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-topo a {
+  color: white;
+  text-decoration: none;
+}
+
+/* ===== BOTÃO MENU ===== */
+.btn-menu {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  background:#13240cee;
+  color: white;
+  border: none;
+  font-size: 22px;
+  padding: 8px 12px;
+  cursor: pointer;
+  z-index: 2000;
+  border-radius: 5px;
+}
+
+/* ===== CARDS ===== */
+
+.cards-container{
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+  padding: 35px 45px;
+}
+
+.card{
+  background: rgba(49, 97, 39, 0.2);;
+  width: 250px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px solid rgba(89, 163, 80, 0.3);
+  text-align: center;
+  transition: 0.3s; /* animação suave */
+}
+
+/* EFEITO HOVER */
+.card:hover{
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(245, 241, 241, 0.3);
+}
+
+.card img{
+  width: 100%;
+  border-radius: 8px;
+}
+
+.card h3{
+  margin-top: 10px;
+}
+
+.card p{
+  font-size: 14px;
+}
+
+p {
+  color: #030303;
+  font-size: 18px;
+  text-align: center;
+}
+h3 {
+  color: #769c56;
+  font-size: 24px;
+  text-align: center;
+}
+img {
+  display: block;
+  margin: 0 auto 20px;
+  border-radius: 10px;
+  margin-right: 10px;
+  transform: translateY(-10px);      /* sobe ao passar o mouse */
+
+}
+
+.btn-site{
+  padding: 12px 32px;
+  background:#13240cee;
+  color: rgb(255, 248, 209);
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-site:hover{
+  background:#334e2c;
+  color:#fff;
+  transform: scale(1.05);
+}
+.doacao-ong{
+background:rgba(89, 163, 80, 0.3);
+padding: 60px 20px;
+text-align: center;
+}
+
+.doacao-ong h2{
+font-size: 32px;
+margin-bottom: 20px;
+color: #2e7d32;
+}
+
+.doacao-ong p{
+max-width: 700px;
+margin: auto;
+margin-bottom: 40px;
+font-size: 18px;
+}
+
+.doacao-cards{
+display: flex;
+justify-content: center;
+gap: 30px;
+flex-wrap: wrap;
+}
+
+.doacao-card{
+background: white;
+padding: 25px;
+width: 250px;
+border-radius: 10px;
+box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.destaque{
+border: 2px solid #2e7d32;
+transform: scale(1.05);
+}
+
+.btn-doar{
+margin-top: 15px;
+background: #2e7d32;
+color: white;
+border: none;
+padding: 10px 20px;
+border-radius: 6px;
+cursor: pointer;
+}
+
+.btn-doar:hover{
+background: #1b5e20;
+}
+
+.pix-area{
+margin-top: 40px;
+}
+.barra-doacao{
+width: 100%;
+max-width: 500px;
+height: 25px;
+background: #ddd;
+border-radius: 20px;
+margin: auto;
+overflow: hidden;
+}
+
+.progresso{
+width: 45%;
+height: 100%;
+background: #2e7d32;
+}
+.logo{
+    width:350px;
+    margin-bottom:5px;
+    display:block;
+    margin-left:auto;
+    margin-right:auto;
+}
+.logo-menu{
+width:100px;
+}
+footer{
+  background:rgba(89, 163, 80, 0.3);
+  color:white;
+  padding:40px 20px 20px;
+  font-family:Arial, sans-serif;
+}
+
+.footer-container{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:30px;
+  max-width:1200px;
+  margin:auto;
+}
+
+.footer-section{
+  flex:1 1 250px;
+}
+
+.footer-section h3{
+  font-size:18px;
+  margin-bottom:15px;
+  color:#fcf960;
+}
+
+.footer-section p{
+  margin:5px 0;
+  font-size:14px;
+}
+
+.footer-section .pagamento-icons img{
+  width:48px;
+  margin-right:10px;
+  margin-top:5px;
+}
+
+.footer-section .social-icons a{
+  display:block;
+  color:white;
+  text-decoration:none;
+  margin-bottom:8px;
+  font-size:14px;
+  transition:0.3s;
+}
+
+.footer-section .social-icons a:hover{
+  color:#fcf960;
+}
+
+.footer-bottom{
+  text-align:center;
+  margin-top:30px;
+  border-top:1px solid rgba(255,255,255,0.3);
+  padding-top:15px;
+  font-size:13px;
+  opacity:0.8;
+}

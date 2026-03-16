@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ônibus</title>
+
+<style>
+   
+/* ================= HERO / BANNER ================= */
+
+.hero{
+    position: relative;
+    height: 80vh;
+
+    background-image: url("img2/imagem\ 1\ ib.jpg");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+/* camada escura por cima da imagem */
+.hero-overlay{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0, 0, 0, 0.5); /* escurece o fundo */
+}
+
+/* conteúdo do banner */
+.hero-content{
+  position: relative; /* fica acima do overlay */
+  z-index: 2;
+}
+
+/* título principal */
+.hero-content h2{
+  font-size: 48px;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+/* subtítulo */
+.hero-content p{
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.btn-hero {
+  padding: 12px 32px;
+  background:#13240c1a;
+  color:rgb(255, 248, 209);
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 30px; /* deixa arredondado */
+  transition: 0.3s;
+}
+
+.btn-hero:hover {
+  background: #334e2c;
+  color: #fff;
+}
+
+/* ===== MENU TOPO ===== */
+.menu-topo {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color:#13240cee;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.menu-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu-topo ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-topo a {
+  color: white;
+  text-decoration: none;
+}
+
+/* ===== BOTÃO MENU ===== */
+.btn-menu {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  background:#13240cee;
+  color: white;
+  border: none;
+  font-size: 22px;
+  padding: 8px 12px;
+  cursor: pointer;
+  z-index: 2000;
+  border-radius: 5px;
+}
+
+.botao{
+background-color:   rgb(119,148,105);
+color: white;
+padding: 10px 20px;
+text-decoration: none;
+border-radius: 5px;
+}</style>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style2.css">
+
+</head>
+
+<body>
+<section class="inicio"></section>
+  <!-- HERO / BANNER PRINCIPAL -->
+<section class="hero">
+  <div class="hero-overlay"></div> <!-- overlay escuro -->
+  <div class="hero-content">
+    <h2>UrbanGreen Smart</h2>
+    <p>Sustentabilidade e tecnologia juntas</p>
+  
+</section>
+
+
+    <!-- MENU DO TOPO -->
+<nav class="menu-topo">
+  <div class="menu-container">
+    <img src="img2/logo tipo.png" alt="html" width="100" height="100" class="logo-menu">
+    <div class="logo"></div>
+    <ul>
+
+   
+      <li><a href="Infraestrutura Urbana.html">Início</a></li>
+      <li><a href="parceiros.html">Parceiros</a></li>
+      <li><a href="nossa parada.html">Materiais</a></li>
+     <li><a href="doacao.html">Doar</a></li>
+      
+    </ul>
+  </div>
+</nav>
+
+
+<!-- SEÇÃO PARCEIROS -->
+<section id="parceiros">
+<h1 class="titulo-parceiros">Parceiros</h1>
+
+<section class="cards-container">
+
+  <div class="card">
+<img src="img2/imagem 8 ib.jpeg"  width="250" height="200">
+</div>
+
+<div class="card">
+<img src="img2/par2.jpeg"  width="250" height="200">
+</div>
+
+<div class="card">
+<img src="img2/par1.jpeg"  width="250" height="200" >
+</div>
+
+<div class="card">
+<img src="img2/par3.jpeg"  width="250" height="200">
+</div>
+
+<div class="card">
+<img src="img2/par4.jpeg"  width="250" height="200">
+</div>
+</section>
+
+<div class="container">
+
+<div class="card-p">
+<div class="card-text">
+<p> <b> Nossa empresa mantém uma parceria estratégica com o Hotel Fazenda Éden, com o objetivo de promover mobilidade sustentável e oferecer experiências completas de turismo aos visitantes.
+
+Nessa colaboração, disponibilizamos pacotes de turismo e viagem realizados por meio de ônibus fornecidos pela nossa empresa, garantindo conforto, segurança e organização no transporte dos turistas até o destino. 
+
+Além disso, contribuímos com a sustentabilidade do local ao disponibilizar carros elétricos para a locomoção interna do hotel, facilitando o deslocamento dos hóspedes de forma prática e ecológica.
+
+Também implementamos paradas de ônibus sustentáveis, reforçando o compromisso das duas organizações com soluções de mobilidade que respeitam o meio ambiente.
+
+Outro ponto importante da parceria é o suporte no transporte dos funcionários do hotel, para o qual disponibilizamos ônibus dedicados, garantindo deslocamentos eficientes e seguros.
+
+Dessa forma, a parceria entre nossa empresa e o Hotel Fazenda do Éden fortalece tanto o setor turístico quanto as práticas sustentáveis de transporte. 
+</p>
+
+</div>
+</div>
+
+</div>
+</section>
+<h1 class="titulo-parceiros">Pacotes de Viagem</h1>
+
+<section class="cards-container">
+
+  <div class="card">
+<h3 style = "color:rgb(30, 58, 31);font-size:20px;">Fim de Semana Sustentável</h3>
+<p>Viagem de ônibus confortável até o Hotel Fazenda do Éden, hospedagem de 2 dias e passeios internos com carros elétricos.</p>
+<button class="btn-preco">R$ 350</button>
+</div>
+
+<div class="card">
+<h3 style = "color:rgb(30, 58, 31);font-size:20px;">Turismo em Família</h3>
+<p>Transporte de ônibus ida e volta, hospedagem familiar e acesso às áreas de lazer do hotel.</p>
+<button class="btn-preco">R$ 420</button>
+</div>
+
+<div class="card">
+<h3 style = "color:rgb(30, 58, 31);font-size:20px;">Experiência Natureza</h3>
+<p>Pacote com trilhas guiadas, hospedagem e transporte interno sustentável dentro do hotel.</p>
+<button class="btn-preco">R$ 300</button>
+</div>
+
+<div class="card">
+<h3 style = "color:rgb(30, 58, 31);font-size:20px;">Relaxamento no Campo</h3>
+<p>Viagem de ônibus, hospedagem tranquila no hotel fazenda e acesso às áreas verdes.</p>
+<button class="btn-preco">R$ 280</button>
+</div>
+
+<div class="card">
+<h3 style = "color:rgb(30, 58, 31);font-size:20px;">Excursão Escolar</h3>
+<p>Transporte seguro para estudantes com atividades educativas sobre sustentabilidade.</p>
+<button class="btn-preco">R$ 150</button>
+</div>
+
+ <div class="card">
+<h3 style = "color:rgb(30, 58, 31);font-size:20px;">Turismo Corporativo</h3>
+<p>Viagem de equipes em ônibus da empresa com hospedagem e espaço para reuniões.</p>
+<button class="btn-preco">R$ 500</button>
+</div>
+
+<div class="card">
+<h3 style = "color:rgb(30, 58, 31);font-size:20px;">Aventura no Hotel Fazenda</h3>
+<p>Hospedagem de 3 dias com trilhas ecológicas e atividades ao ar livre.</p>
+<button class="btn-preco">R$ 450</button>
+</div>
+
+<div class="card">
+<h3 style = "color:rgb(30, 58, 31);font-size:20px;">Pacote Romântico</h3>
+<p>Hospedagem para casal com passeio interno em carros elétricos e ambiente tranquilo.</p>
+<button class="btn-preco">R$ 380</button>
+</div>
+
+<div class="card">
+<h3 style = "color:rgb(30, 58, 31);font-size:20px;">Turismo Sustentável Completo</h3>
+<p>Hospedagem completa, transporte de ônibus ecológico e mobilidade elétrica no hotel.</p>
+<button class="btn-preco">R$ 520</button>
+</div>
+
+<div class="card">
+<h3 style = "color:rgb(30, 58, 31);font-size:20px;">Dia de Lazer no Hotel</h3>
+<p>Transporte ida e volta no mesmo dia com acesso às áreas de lazer do hotel.</p>
+<a href="https://devweb20261-dot.github.io/teste66/HotelFazendaEDEN/hotelfazenda.html" target="_blank" class="botao">R$ 120</a></button>
+
+    
+</body>
+
+</html>

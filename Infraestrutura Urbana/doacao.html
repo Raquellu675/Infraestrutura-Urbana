@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <section class="inicio"></section>
+  <!-- HERO / BANNER PRINCIPAL -->
+<section class="hero">
+  <div class="hero-overlay"></div> <!-- overlay escuro -->
+  <div class="hero-content">
+    <h2>UrbanGreen Smart</h2>
+    <p>Sustentabilidade e tecnologia juntas</p>
+    <a href="colecoes.html" class="btn-hero">Nós conheça</a>
+  </div>
+</section>
+
+
+<!-- MENU DO TOPO -->
+<nav class="menu-topo">
+  <div class="menu-container">
+    <img src="img2/logo tipo.png" alt="html" width="100" height="100" class="logo-menu">
+    <div class="logo">UrbanGreen Smart</div>
+    <ul>
+
+   
+      <li><a href="Infraestrutura Urbana.html">Início</a></li>
+      <li><a href="parceiros.html">Parceiros</a></li>
+      <li><a href="nossa parada.html">Materiais</a></li>
+   <li><a href="doacoes.html">Doar</a></li>
+      
+    </ul>
+  </div>
+</nav>
+
+   
+<section class="doacao-ong">
+
+<h2>🌱 Apoie Nosso Projeto</h2>
+
+<p>
+Nossa iniciativa busca melhorar as paradas de ônibus com soluções sustentáveis
+como telhados verdes, energia solar e tecnologia inteligente.
+Sua doação ajuda a transformar essa ideia em realidade.
+</p>
+
+<div class="doacao-cards">
+
+<div class="doacao-card">
+<h3>💚 Apoio Básico</h3>
+<p>Ajude com qualquer valor para apoiar nosso projeto.</p>
+<button class="btn-doar">Doar</button>
+</div>
+
+<div class="doacao-card destaque">
+<h3>🌿 Apoiador Verde</h3>
+<p>Contribua para implantação de telhados verdes.</p>
+<button class="btn-doar">Doar</button>
+</div>
+
+<div class="doacao-card">
+<h3>🌍 Parceiro Sustentável</h3>
+<p>Ajude a expandir a infraestrutura sustentável.</p>
+<button class="btn-doar">Doar</button>
+</div>
+
+</div>
+<h3>Doe via Pix 💚</h3>
+
+<p id="pix-chave">pix@urbangreen.com</p>
+
+<button onclick="copiarPix()" class="btn-doar">
+Copiar chave Pix
+</button>
+
+<p id="mensagem"></p>
+</section>
+
+<img src="img2/qr code 2.png" width="180">
+<script>
+function copiarPix() {
+
+var chave = document.getElementById("pix-chave").innerText;
+
+navigator.clipboard.writeText(chave);
+
+document.getElementById("mensagem").innerText = "✅ Chave Pix copiada!";
+}
+</script>
+</div>
+
+<h3>Meta de Doações</h3>
+
+<p id="valor"></p>
+
+<div class="barra-doacao">
+<div id="progresso" class="progresso"></div>
+</div>
+<h3>Meta de Doações</h3>
+
+<p>R$450 arrecadados de R$1000</p>
+
+<div class="barra-doacao">
+  <div class="progresso"></div>
+</div>
+
+<script>
+
+let meta = 1000;
+let arrecadado = 450;
+
+let porcentagem = (arrecadado / meta) * 100;
+
+document.getElementById("progresso").style.width = porcentagem + "%";
+
+document.getElementById("valor").innerText =
+"R$" + arrecadado + " arrecadados de R$" + meta;
+
+</script>
+</body>
+</html>
