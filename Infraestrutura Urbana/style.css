@@ -324,3 +324,55 @@ footer{
   font-size:13px;
   opacity:0.8;
 }
+@media (max-width: 768px){
+
+/* remove o espaço gigante do body */
+body{
+  padding:20px;
+}
+
+/* cards ficam em coluna */
+.card{
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+}
+
+/* imagens ficam responsivas */
+.card img{
+  width:100%;
+  max-width:350px;
+}
+
+/* texto centralizado */
+.card-text{
+  text-align:center;
+}
+
+/* parágrafos ajustados */
+p{
+  font-size:16px;
+}
+
+/* menu superior ajustado */
+.menu-container{
+  flex-direction:column;
+  gap:10px;
+}
+
+/* remove posições fixas quebradas */
+.ul-menu{
+  position:static;
+}
+
+.logo{
+  position:static;
+  margin:0;
+}
+
+#botao-menu{
+  position:absolute;
+  left:10px;
+}
+
+}
